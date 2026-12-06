@@ -13,7 +13,7 @@ cask "prismlink" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "PrismLink.app"
 
@@ -28,8 +28,6 @@ cask "prismlink" do
   caveats <<~EOS
     If macOS Gatekeeper blocks unsigned/ad-hoc launches, run:
       xattr -dr com.apple.quarantine "/Applications/PrismLink.app"
-    Or install with:
-      brew install --cask --no-quarantine CRACKRAMMER/tap/prismlink
 
     To enable the full-duplex CoreAudio virtual microphone on macOS Host, open the DMG
     and run install-hal-plugin.sh to install PrismLinkVirtualMic.driver.
