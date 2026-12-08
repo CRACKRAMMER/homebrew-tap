@@ -1,6 +1,6 @@
 cask "prismray" do
   version "1.2.0"
-  sha256 "2bf6c5980fd7af4fecece1c04cec83fe5342edcc3f7d3a6dad9b78e58f85a0c4"
+  sha256 "863a02e78e0dae8c609efa92493f63b9eedce44e9d7e772bd9c364b41d33b1fd"
 
   url "https://github.com/CRACKRAMMER/PrismRay/releases/download/v#{version}/prismray-macos-arm64-full.dmg"
   name "PrismRay"
