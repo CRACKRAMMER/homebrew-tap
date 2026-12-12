@@ -1,6 +1,6 @@
 cask "prismlink" do
   version "0.1.4"
-  sha256 "c76853f026d919ff2a32d690e545835a8f386dc06375ed3ca67f77bb9f71029f"
+  sha256 "d9fbbe3fcb57fc4eec74c6f66cf46c732cb4757da85c9f1ac1195c7f5910a10b"
 
   url "https://github.com/CRACKRAMMER/PrismLink/releases/download/v#{version}/prismlink-macos-arm64.dmg"
   name "PrismLink"
