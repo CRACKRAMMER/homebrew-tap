@@ -2,8 +2,8 @@ cask "omnireader" do
   arch arm: "aarch64", intel: "x64"
 
   version "2.1.4"
-  sha256 arm:   "39ec9f958720e7d5f8f95a6e60750e4fce2c5472dd7a1701c5bde205a5c76bfe",
-         intel: "2b495150bc5ab779bedadb69d55fb6aa10e6ed6518bcd3cb4b6804e9b26a5e92"
+  sha256 arm:   "55f3a291e915c637886f1bd6dbc9600d4296ca193e9995a0b2ffae4ef114a5d2",
+         intel: "953ab28280af1c07af3417184d9658668c8f71e8c3f9bd2c9e6ad497f9041343"
 
   url "https://github.com/CRACKRAMMER/OmniReader/releases/download/v#{version}/OmniReader_#{version}_#{arch}.dmg"
   name "OmniReader"
