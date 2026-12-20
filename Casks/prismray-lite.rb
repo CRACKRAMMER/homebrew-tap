@@ -1,8 +1,8 @@
 cask "prismray-lite" do
-  version "2.0.1"
-  sha256 "ef19fcf4f4c7b2d7977b4838157f680ab9230cdd85a9962eea8ff7ab2ad3d06c"
+  version "2.0.2"
+  sha256 "67daef88c0e6e2d386f9bcdbd276bdfd8b8dd209ec342576629e4e0b0e485369"
 
-  url "https://github.com/CRACKRAMMER/PrismRay/releases/download/v#{version}/prismray-macos-arm64-lite.dmg"
+  url "https://github.com/CRACKRAMMER/PrismRay/releases/download/v#{version}/prismray-v#{version}-macos-arm64-lite.dmg"
   name "PrismRay"
   desc "Cross-platform dual-core proxy client (Lite edition, downloads cores on demand)"
   homepage "https://github.com/CRACKRAMMER/PrismRay"
