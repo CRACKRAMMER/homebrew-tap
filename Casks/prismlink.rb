@@ -1,8 +1,8 @@
 cask "prismlink" do
-  version "0.2.2"
-  sha256 "3ec722efe32f19f266c999e40ec8c23dd3ae2a1bbab1bfe145f39e1d1b5510b3"
+  version "0.3.0"
+  sha256 "20e1d46c6c14f6a2d281553864df011aa0cc1a0bfa57db2d0e59e9307c678309"
 
-  url "https://github.com/CRACKRAMMER/PrismLink/releases/download/v#{version}/prismlink-macos-arm64.dmg"
+  url "https://github.com/CRACKRAMMER/PrismLink/releases/download/v#{version}/prismlink-v#{version}-macos-arm64.dmg"
   name "PrismLink"
   desc "Cross-platform competitive low-latency remote desktop & game streaming"
   homepage "https://github.com/CRACKRAMMER/PrismLink"
